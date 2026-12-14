@@ -1,0 +1,26 @@
+[package]
+name = "hevc"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Cross-platform FFI/JNI/WASM bindings for the pure-Rust h265 and h265enc crates"
+
+[lib]
+name = "hevc"
+crate-type = ["rlib", "cdylib", "staticlib"]
+
+[features]
+default = ["c-abi"]
+c-abi = []
+android-jni = ["dep:jni", "dep:android_logger", "dep:log"]
+wasm = ["dep:wasm-bindgen", "dep:js-sys"]
+
+[dependencies]
+h265 = { path = "../h265" }
+h265enc = { path = "../h265enc" }
+jni = { workspace = true, optional = true }
+android_logger = { workspace = true, optional = true }
+log = { workspace = true, optional = true }
+wasm-bindgen = { workspace = true, optional = true }
+js-sys = { workspace = true, optional = true }

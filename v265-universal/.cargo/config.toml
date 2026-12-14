@@ -1,0 +1,33 @@
+# Cross-platform Cargo configuration for v265-universal (pure Rust, zero C toolchains)
+
+# Android 64-bit ARM (16 KB ELF page alignment required for Android 15+ devices)
+[target.aarch64-linux-android]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+# Android 64-bit x86_64 emulator/tablet (16 KB ELF page alignment)
+[target.x86_64-linux-android]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+# Android 32-bit ARMv7 (16 KB ELF page alignment)
+[target.armv7-linux-androideabi]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+# Android 32-bit x86 emulator (16 KB ELF page alignment)
+[target.i686-linux-android]
+rustflags = [
+    "-C", "link-arg=-Wl,-z,max-page-size=16384",
+    "-C", "link-arg=-Wl,-z,common-page-size=16384",
+]
+
+# WebAssembly target (single-threaded, zero-unsafe wasm-bindgen runtime)
+[target.wasm32-unknown-unknown]
+rustflags = []

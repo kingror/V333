@@ -1,0 +1,39 @@
+# Rust / Cargo build outputs
+/target/
+**/target/
+Cargo.lock
+
+# WASM / wasm-pack artifacts
+pkg/
+**/pkg/
+*.wasm
+
+# Native shared/static libraries
+*.so
+*.dylib
+*.dll
+*.lib
+*.a
+*.exp
+*.pdb
+*.xcframework/
+
+# Android / Gradle artifacts
+build/
+**/build/
+.gradle/
+.cxx/
+local.properties
+
+# IDE & OS metadata
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Temporary media test files
+*.h265
+*.hevc
+*.yuv
+*.rgba

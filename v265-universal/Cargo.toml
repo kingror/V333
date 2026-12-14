@@ -1,0 +1,31 @@
+[workspace]
+members = [
+    "h265",
+    "h265enc",
+    "hevc",
+]
+resolver = "2"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "Apache-2.0"
+authors = ["v265-universal contributors"]
+repository = "https://example.invalid/v265-universal"
+rust-version = "1.78"
+
+[workspace.dependencies]
+thiserror = "2.0.11"
+rust_h265 = "0.4.1"
+log = "0.4.22"
+android_logger = "0.15.1"
+jni = "0.21.1"
+wasm-bindgen = "0.2.100"
+js-sys = "0.3.77"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+panic = "abort"
+strip = "symbols"
