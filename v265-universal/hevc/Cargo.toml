@@ -4,7 +4,7 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 authors.workspace = true
-description = "Cross-platform FFI/JNI/WASM bindings for the pure-Rust h265 and h265enc crates"
+description = "Cross-platform C ABI, Android JNI, Apple Swift, and WebAssembly bindings for v265-universal by RORN (Neeraj Ror)"
 
 [lib]
 name = "hevc"
@@ -24,3 +24,8 @@ android_logger = { workspace = true, optional = true }
 log = { workspace = true, optional = true }
 wasm-bindgen = { workspace = true, optional = true }
 js-sys = { workspace = true, optional = true }
+
+[[bench]]
+name = "codec_pipeline"
+harness = false
+required-features = ["c-abi"]

@@ -3,15 +3,16 @@ members = [
     "h265",
     "h265enc",
     "hevc",
+    "v265-cli",
 ]
 resolver = "2"
 
 [workspace.package]
-version = "0.1.0"
+version = "0.2.0"
 edition = "2021"
 license = "Apache-2.0"
-authors = ["v265-universal contributors"]
-repository = "https://example.invalid/v265-universal"
+authors = ["RORN (Neeraj Ror)"]
+repository = "https://github.com/rorn/v265-universal"
 rust-version = "1.78"
 
 [workspace.dependencies]

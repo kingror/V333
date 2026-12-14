@@ -4,8 +4,12 @@ version.workspace = true
 edition.workspace = true
 license.workspace = true
 authors.workspace = true
-description = "Pure-Rust H.265/HEVC bitstream parser, parameter-set validator, decoder, and YUV-to-RGBA converter"
+description = "Pure-Rust H.265/HEVC decoder created by RORN (Neeraj Ror): Annex-B/hvcC framing, parameter sets, SEI/HDR, POC tracking, bilinear scaling, and multi-format color conversion"
 
 [dependencies]
 rust_h265 = { workspace = true }
 thiserror = { workspace = true }
+
+[[bench]]
+name = "decoder_throughput"
+harness = false

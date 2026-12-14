@@ -1,0 +1,16 @@
+[package]
+name = "v265-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+description = "Zero-dependency pure-Rust H.265/HEVC CLI tool (inspect, decode, scrub, encode-sample, bench) created by RORN (Neeraj Ror)"
+
+[[bin]]
+name = "v265"
+path = "src/main.rs"
+
+[dependencies]
+h265 = { path = "../h265" }
+h265enc = { path = "../h265enc" }
+hevc = { path = "../hevc" }

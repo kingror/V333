@@ -1,0 +1,4 @@
+module HevcCodec {
+    header "hevc.h"
+    export *
+}

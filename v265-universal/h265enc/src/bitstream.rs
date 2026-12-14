@@ -139,7 +139,9 @@ const RANGE_TAB_LPS: [[u8; 4]; 64] = [
 /// Context state (`pStateIdx` in `0..=63`, `valMps` in `0..=1`) initialized per H.265 9.3.2.2.
 #[derive(Debug, Clone, Copy)]
 pub struct CabacContext {
+    /// Probability state index `pStateIdx` (`0..=63`).
     pub state_idx: u8,
+    /// Most probable symbol (`0` or `1`).
     pub val_mps: u8,
 }
 
